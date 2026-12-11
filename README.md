@@ -1,6 +1,6 @@
 # mac-office-pdf
 
-An agent skill (Claude Code and other [skills](https://skills.sh)-compatible agents) that exports `.pptx` and `.docx` to PDF on macOS with the installed Microsoft PowerPoint or Word, unattended.
+An agent skill for [skills](https://skills.sh)-compatible agents that exports `.pptx` and `.docx` to PDF on macOS with the installed Microsoft PowerPoint or Word, unattended.
 
 Scripted Office export tends to hang on dialogs nobody is there to answer: "repair this file?" after a python-pptx edit leaves a duplicate part, "grant file access" for any path outside the Office sandbox, or a prompt left over from an earlier run. This skill checks the package first, clears Cancel-type dialogs through the accessibility API, and does all file I/O inside the Office group container, so the export finishes without anyone clicking.
 
